@@ -1,0 +1,266 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: all .5s linear;
+}
+header{
+    width: 100%;
+    height: 120px;
+    border: 1px solid;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    background: rgb(0,0,0,0.71);
+    z-index: 1;
+}
+
+header .logo{
+    width: 10%;
+    height: 80%;
+    border: 1px solid;
+    background: url(img/1.jpg)no-repeat 50% 55%/184%;
+}
+header nav{
+    width: 40%;
+    height: 70%;
+    border: 1px solid;
+}
+header nav ul{
+    height: 100%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav ul li a{
+    color: #fff;
+    background: darkred;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+}
+header nav ul li a:hover{
+    background: none;
+    color: darkred;
+}
+header .shop-card{
+    width: 15%;
+    height: 80%;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+header .shop-card .shop{
+    font-size: 35px;
+    color: darkred;
+    cursor: pointer;
+}
+header .shop-card .count{
+    width: 15%;
+    text-align: center;
+    font-size: 20px;
+    position: absolute;
+    top: 5%;
+    right: 35%;
+    border: none;
+    outline: none;
+    background: none;
+    color: #fff;
+}
+header .find-block{
+    width: 20%;
+    height: 70%;
+    border: 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+header .find-block i{
+    font-size: 20px;
+    padding: 10px;
+    background: darkred;
+    color: #fff;
+    cursor: pointer;
+}
+header .find-block i:nth-child(1){
+    padding: 10px 13px ;
+}
+header .find-block i:nth-child(4){
+    padding: 10px 13px ;
+}
+header .find-block i:hover{
+    transform: rotate(15deg);
+    border-radius:50% ;
+}
+.basket{
+    width: 500px;
+    height: auto;
+    background: rgba(65, 6, 6, 0.736);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    position: absolute;
+    top: 100%;
+    clip-path: circle(0.0% at 50% 50%);
+    padding: 20px;
+}
+.open{
+    clip-path: circle(70.7% at 50% 50%);
+}
+.basket div{
+    width: 90%;
+    height: 30%;
+    background:#fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.basket div img{
+    width: 50px;
+}
+.basket div h2{
+    font-size: 16px;
+    text-align: center;
+    padding-right: 16px;
+}
+.basket div h3{
+    text-align: center;
+    font-size:14px;
+    padding-right: 16px;
+}
+.basket div .del{
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    background: red;
+    color: #fff;
+    border: none;
+}
+.price{
+    width: 200px;
+    height: 40px;
+    background: rgba(65, 6, 6, 0.736);
+    position: absolute;
+    top: 100%;
+    right: 15%;
+    border: none;
+    outline: none;
+    color: #fff;
+    text-align: center;
+    font-size: 23px;
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+}
+.open2 {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+main{
+    width: 100%;
+    height: 600px;
+    background: url(img/2.jpg)no-repeat center/cover fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .glass{
+    width: 200px;
+    transform: translateX(-650px);
+}
+main .left{
+    width: 200px;
+    transform: translateX(450px) scale(-1,1) rotate(-30deg);
+}
+main .right{
+    width: 200px;
+    transform: translateX(-450px) rotate(-30deg);
+}
+main:hover .left{
+    transform: translateX(-15px) scale(-1,1) rotate(0deg);
+}
+main:hover .right{
+    transform: translateX(15px) rotate(0deg);
+}
+.sec1{
+    width: 100%;
+    height: 600px;
+    border: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    position: relative;
+}
+.sec1 .wine{
+    width: 20%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    gap: 1rem;
+    box-shadow: inset 0 0 15px darkred;
+}
+.sec1 .wine img{
+    width: 150px;
+}
+.sec1 .wine h2{
+    text-align: center;
+    font-family: cursive;
+    color: darkred;
+    font-size: 20px;
+    padding: 0 10px;
+}
+.sec1 .wine h3{
+    text-align: center;
+    color: red;
+    font-family: cursive;
+}
+.sec1 .wine .buy{
+    padding:10px;
+    background: darkred;
+    color: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    bottom: 3%;
+    right: 15%;
+}
+.sec1 .wine:nth-of-type(2) img{
+    width: 180px;
+    
+}
+.sec1 .wine:nth-of-type(2) .buy{
+    bottom:10%;
+    bottom: 3%;
+}
+.sec1 .wine:nth-of-type(3) img{
+    width: 180px;
+    
+}
+.sec1 .wine:nth-of-type(3) .buy{
+    bottom:10%;
+    bottom: 4%;
+}
+.sec1 .wine:nth-of-type(4) img{
+    width: 180px;
+    
+}
+.sec1 .wine:nth-of-type(4) .buy{
+    bottom:10%;
+    bottom: 4%;
+}
+.sec1 .png2{
+    width: 270px;
+    position: absolute;
+    top:0%;
+    left: 0%;
+    transform: scale(-1,1) rotate(7deg);
+}
